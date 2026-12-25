@@ -14,7 +14,7 @@
       "fr": "EdTech · RAG local",
       "en": "EdTech · Local RAG"
     },
-    "image": "/content/projects/lectio.png",
+    "image": "/content/projects/capture-d-ecran-2026-12-25-023323-1798162531673.webp",
     "problem": {
       "fr": "Réviser un cours en PDF veut souvent dire envoyer le fichier à un chat en ligne, ou chercher à la main. Les réponses n’indiquent pas toujours la page exacte, et le document quitte la machine.",
       "en": "Studying a PDF course often means sending the file to an online chat, or searching by hand. Answers do not always point to the exact page, and the document leaves the machine."
@@ -35,7 +35,8 @@
       "fr": "Rust · Tauri 2 · React · TypeScript · SQLite · ONNX · Pdfium · Ollama",
       "en": "Rust · Tauri 2 · React · TypeScript · SQLite · ONNX · Pdfium · Ollama"
     },
-    "githubUrl": "https://github.com/HE11032006/Lectio"
+    "githubUrl": "https://github.com/HE11032006/Lectio",
+    "liveUrl": "https://lectio.euloge.me/"
   },
   {
     "slug": "everycli",
