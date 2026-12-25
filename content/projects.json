@@ -53,7 +53,7 @@
       "fr": "CLI · IA locale",
       "en": "CLI · Local AI"
     },
-    "image": "/content/projects/everycli-photo-1789538477965.webp",
+    "image": "/content/projects/evrycli-1798193229827.webp",
     "problem": {
       "fr": "Trouver une commande Git, Docker, Linux ou script shell ou meme ssh peut casser le rythme de travail : il faut souvent quitter le terminal, chercher en ligne, demander aux llms. On attends souvent quelques secondes, en tout cas suffisant pour switcher vers une autre tache ou perdre le focus.",
       "en": "Finding a Git, Docker, Linux or shell script command can break the workflow: you often need to leave the terminal, search online, ask the llms. We  often need to wait a few seconds, which is enough time to switch to another task or lose focus."
@@ -74,7 +74,7 @@
       "fr": "Rust · ONNX Runtime · paraphrase-multilingual-MiniLM-L12-v2 · YAML · TypeScript · Next.js · Python · Jupyter Notebook · Shell · PowerShell",
       "en": "Rust · ONNX Runtime · paraphrase-multilingual-MiniLM-L12-v2 · YAML · TypeScript · Next.js · Python · Jupyter Notebook · Shell · PowerShell"
     },
-    "liveUrl": "https://everycli.vercel.app",
+    "liveUrl": "https://everycli.euloge.me",
     "githubUrl": "https://github.com/HE11032006/EveryCli"
   },
   {
@@ -92,7 +92,7 @@
       "fr": "Assistant IA / Productivité",
       "en": "AI Assistant / Productivity"
     },
-    "image": "/content/projects/imag-1789538543839.webp",
+    "image": "/content/projects/recal-1798193215947.webp",
     "problem": {
       "fr": "Les étudiants perdent du temps à rechercher manuellement des hackathons, stages, bourses et fellowships sur plusieurs plateformes, avec un risque élevé de manquer des opportunités pertinentes.",
       "en": "Students spend significant time manually tracking hackathons, internships, scholarships, and fellowships across multiple platforms, with a high risk of missing relevant opportunities."
