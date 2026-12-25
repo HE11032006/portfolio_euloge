@@ -113,7 +113,8 @@
       "fr": "Vite.js · React · TypeScript · Python · AWS · Amazon Bedrock · Electron",
       "en": "Vite.js · React · TypeScript · Python · AWS · Amazon Bedrock · Electron"
     },
-    "githubUrl": "https://github.com/HE11032006/Recal"
+    "githubUrl": "https://github.com/HE11032006/Recal",
+    "liveUrl": "https://recal.euloge.me"
   },
   {
     "slug": "securelist",
