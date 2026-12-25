@@ -1,5 +1,43 @@
 [
   {
+    "slug": "lectio",
+    "title": {
+      "fr": "Lectio",
+      "en": "Lectio"
+    },
+    "shortDescription": {
+      "fr": "App Windows locale pour réviser des PDF : recherche hybride, citations de pages, notes, quiz et fiches.",
+      "en": "Local Windows app for studying PDFs: hybrid search, page citations, notes, quizzes and flashcards."
+    },
+    "year": "2026",
+    "category": {
+      "fr": "EdTech · RAG local",
+      "en": "EdTech · Local RAG"
+    },
+    "image": "/content/projects/lectio.png",
+    "problem": {
+      "fr": "Réviser un cours en PDF veut souvent dire envoyer le fichier à un chat en ligne, ou chercher à la main. Les réponses n’indiquent pas toujours la page exacte, et le document quitte la machine.",
+      "en": "Studying a PDF course often means sending the file to an online chat, or searching by hand. Answers do not always point to the exact page, and the document leaves the machine."
+    },
+    "solution": {
+      "fr": "Lectio reste sur l’ordinateur. Tu importes un PDF, tu poses une question, tu ouvres la page citée. Une recherche lexicale et vectorielle fusionne les classements. Le Studio produit des notes, un quiz, des fiches, un Word, un PDF ou un tableur. Phase beta, Windows seulement pour le moment.",
+      "en": "Lectio stays on the computer. You import a PDF, ask a question, and open the cited page. Lexical and vector search are fused. Studio produces notes, a quiz, flashcards, Word, PDF or a spreadsheet. Beta, Windows only for now."
+    },
+    "audience": {
+      "fr": "Étudiants et personnes qui veulent réviser des PDF chez eux, sans envoyer leurs cours sur Internet.",
+      "en": "Students and anyone who wants to study PDFs on their own machine, without sending course files to the internet."
+    },
+    "resolution": {
+      "fr": "Tauri 2 sert de coque Windows : une vraie fenêtre native, un installeur, sans le poids d’Electron. React et TypeScript gèrent l’interface, le chat et le Studio, là où l’itération visuelle est la plus rapide. Le cœur est en Rust pour extraire, indexer et chercher sans geler l’UI. SQLite garde la bibliothèque sur le disque et FTS5 fait la recherche par mots (BM25). ONNX avec e5-small, bundlé dans l’app, donne les embeddings sans envoyer le texte dehors. Pdfium lit le PDF (texte et pages). Ollama, installé à part, fait le chat en local pour que le modèle reste chez l’utilisateur.",
+      "en": "Tauri 2 is the Windows shell: a real native window and an installer, without Electron’s weight. React and TypeScript own the UI, chat and Studio, where visual iteration is fastest. The core is Rust so extract, index and search do not freeze the UI. SQLite keeps the library on disk and FTS5 does keyword search (BM25). Bundled ONNX e5-small provides embeddings without sending text out. Pdfium reads the PDF (text and pages). Ollama, installed separately, runs chat locally so the model stays with the user."
+    },
+    "stack": {
+      "fr": "Rust · Tauri 2 · React · TypeScript · SQLite · ONNX · Pdfium · Ollama",
+      "en": "Rust · Tauri 2 · React · TypeScript · SQLite · ONNX · Pdfium · Ollama"
+    },
+    "githubUrl": "https://github.com/HE11032006/Lectio"
+  },
+  {
     "slug": "everycli",
     "title": {
       "fr": "EveryCli",
