@@ -84,12 +84,12 @@ export default function AboutScrollyCard() {
 
   const academic = locale === "fr"
     ? [
-        { role: "Licence Professionnelle en Réseaux, Informatique et Technologie - spécialité Génie logiciel", org: "École Supérieure de Gestion d’Informatique et de Science (ESGIS)", period: "2025 – aujourd’hui", desc: "École Supérieure de Gestion d’Informatique et de Science (ESGIS) : BAC + 3." },
-        { role: "Cours Préparatoire", org: "Cours Préparatoire Père Aupiais (CPPA)", period: "sept. 2023 – juin 2025", desc: "Cours Préparatoire Père Aupiais (CPPA) : BAC + 2." },
+        { role: "Licence professionnelle en Réseaux, Informatique et Technologie, spécialité Génie logiciel", org: "École Supérieure de Gestion d’Informatique et de Science (ESGIS)", period: "2025 à juin 2026", desc: "BAC + 3." },
+        { role: "Cours préparatoire", org: "Cours Préparatoire Père Aupiais (CPPA)", period: "sept. 2023 à juin 2025", desc: "BAC + 2." },
       ]
     : [
-        { role: "Professional Bachelor’s Degree in Networks, IT and Technology - Software Engineering", org: "École Supérieure de Gestion d’Informatique et de Science (ESGIS)", period: "2025 – present", desc: "École Supérieure de Gestion d’Informatique et de Science (ESGIS): BAC + 3." },
-        { role: "Preparatory Course", org: "Cours Préparatoire Père Aupiais (CPPA)", period: "Sep. 2023 – Jun. 2025", desc: "Cours Préparatoire Père Aupiais (CPPA): BAC + 2." },
+        { role: "Professional Bachelor’s Degree in Networks, IT and Technology, Software Engineering", org: "École Supérieure de Gestion d’Informatique et de Science (ESGIS)", period: "2025 to June 2026", desc: "BAC + 3." },
+        { role: "Preparatory Course", org: "Cours Préparatoire Père Aupiais (CPPA)", period: "Sep. 2023 to Jun. 2025", desc: "BAC + 2." },
       ];
 
   const infos = [

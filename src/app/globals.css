@@ -1193,6 +1193,11 @@ img {
   justify-content: space-between;
   gap: 16px;
   align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.about-pin__row strong {
+  flex: 1 1 12rem;
 }
 
 .about-pin__row strong,
@@ -1241,20 +1246,39 @@ img {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 9px;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.about-pin__skills>span {
+.about-pin__chip {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(237, 233, 226, 0.16);
+  color: #ede9e2;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  list-style: none;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
 }
 
-.about-pin__skills i {
-  color: rgba(237, 233, 226, .72);
-  font-size: 16px;
-  font-style: normal;
-  line-height: 1;
+.about-pin__chip svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: rgba(237, 233, 226, 0.92);
+}
+
+.about-pin__chip:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(237, 233, 226, 0.32);
+  transform: translateY(-1px);
 }
 
 .about-pin__awards {
@@ -2371,15 +2395,18 @@ img {
   }
 
   .about-pin__skills {
-    gap: 3px 7px;
+    gap: 6px;
   }
 
-  .about-pin__skills>span {
-    gap: 7px;
-  }
-
-  .about-pin__skills i {
+  .about-pin__chip {
+    padding: 5px 9px;
     font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .about-pin__chip svg {
+    width: 13px;
+    height: 13px;
   }
 
   .about-pin__infos {
